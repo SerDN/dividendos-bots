@@ -1,0 +1,264 @@
+{
+ "nota": "v1.12.13: ex-dividendos proyectados de lo que no está en Nasdaq (mismo trimestre del año anterior + 364 días; el bot frena las entradas del lado que paga de 13 días antes a 8 días después). Lo arma Claude; se actualiza con un bloque. La terminal muestra solo 'fuente'; 'detalle' dice de qué fecha sale. 14/12: + coreanas, SKM, HYUNDAI, RSP, JPM, GD, KORU 29/12, extras posibles 30-31/12, URNM 17/12 (fuentes en 'detalle').",
+ "armado": "2026-12-14",
+ "proyectados": [
+  {
+   "moneda": "BX",
+   "ex": "2027-02-08",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 26/10/2026): ex 09/02/2026 + 364 días"
+  },
+  {
+   "moneda": "DELL",
+   "ex": "2027-01-19",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 21/10/2026): ex 20/01/2026 + 364 días"
+  },
+  {
+   "moneda": "EWJ",
+   "ex": "2026-12-30",
+   "fuente": "ishares.com (Duet)",
+   "detalle": "calendario iShares 2026-2028 (05/10/2026): posible distribución extra 30/12/2026 (EWZ pagó una el 30/12/2025)"
+  },
+  {
+   "moneda": "EWT",
+   "ex": "2026-12-30",
+   "fuente": "ishares.com (Duet)",
+   "detalle": "calendario iShares 2026-2028 (05/10/2026): posible distribución extra 30/12/2026 (EWZ pagó una el 30/12/2025)"
+  },
+  {
+   "moneda": "EWY",
+   "ex": "2026-12-15",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 17/09/2026): ex 16/12/2025 + 364 días"
+  },
+  {
+   "moneda": "EWY",
+   "ex": "2026-12-30",
+   "fuente": "ishares.com (Duet)",
+   "detalle": "calendario iShares 2026-2028 (05/10/2026): posible distribución extra 30/12/2026 (EWZ pagó una el 30/12/2025)"
+  },
+  {
+   "moneda": "EWZ",
+   "ex": "2026-12-15",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 26/10/2026): ex 16/12/2025 + 364 días"
+  },
+  {
+   "moneda": "EWZ",
+   "ex": "2026-12-30",
+   "fuente": "ishares.com (Duet)",
+   "detalle": "calendario iShares 2026-2028 (05/10/2026): posible distribución extra 30/12/2026 (EWZ pagó una el 30/12/2025)"
+  },
+  {
+   "moneda": "EWZ",
+   "ex": "2027-06-14",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 26/10/2026): ex 15/06/2026 + 364 días"
+  },
+  {
+   "moneda": "GD",
+   "ex": "2027-01-15",
+   "fuente": "marketbeat.com",
+   "detalle": "marketbeat.com (copia 26/10): ex 2026-01-16 + 364 días"
+  },
+  {
+   "moneda": "GD",
+   "ex": "2027-04-09",
+   "fuente": "marketbeat.com",
+   "detalle": "marketbeat.com (copia 26/10): ex 2026-04-10 + 364 días"
+  },
+  {
+   "moneda": "GD",
+   "ex": "2027-07-01",
+   "fuente": "marketbeat.com",
+   "detalle": "marketbeat.com (copia 26/10): ex 2026-07-02 + 364 días"
+  },
+  {
+   "moneda": "GD",
+   "ex": "2027-10-08",
+   "fuente": "marketbeat.com",
+   "detalle": "marketbeat.com (copia 26/10): ex 2026-10-09 + 364 días"
+  },
+  {
+   "moneda": "GLW",
+   "ex": "2027-02-26",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 25/10/2026): ex 27/02/2026 + 364 días"
+  },
+  {
+   "moneda": "HYUNDAI",
+   "ex": "2027-02-25",
+   "fuente": "pflowmoney.com",
+   "detalle": "pflowmoney.com: fin de año 2026, ex estimado 25/02/2027 (registro ~28/02)"
+  },
+  {
+   "moneda": "IBM",
+   "ex": "2027-02-09",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 14/11/2026): ex 10/02/2026 + 364 días"
+  },
+  {
+   "moneda": "JPM",
+   "ex": "2027-01-06",
+   "fuente": "marketbeat.com",
+   "detalle": "marketbeat.com (copia 14/12): declarado el 08/12, ex 06/01/2027"
+  },
+  {
+   "moneda": "JPM",
+   "ex": "2027-04-05",
+   "fuente": "marketbeat.com",
+   "detalle": "marketbeat.com (copia 14/12): ex 2026-04-06 + 364 días"
+  },
+  {
+   "moneda": "JPM",
+   "ex": "2027-07-05",
+   "fuente": "marketbeat.com",
+   "detalle": "marketbeat.com (copia 14/12): ex 2026-07-06 + 364 días"
+  },
+  {
+   "moneda": "JPM",
+   "ex": "2027-10-05",
+   "fuente": "marketbeat.com",
+   "detalle": "marketbeat.com (copia 14/12): ex 2026-10-06 + 364 días"
+  },
+  {
+   "moneda": "KORU",
+   "ex": "2026-12-22",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 21/10/2026): ex 23/12/2025 + 364 días"
+  },
+  {
+   "moneda": "KORU",
+   "ex": "2026-12-29",
+   "fuente": "direxion.com",
+   "detalle": "direxion.com: dividendo de diciembre, ex 29/12/2026 (el 22/12 del 12/12 era proyectado)"
+  },
+  {
+   "moneda": "KORU",
+   "ex": "2027-03-23",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 21/10/2026): ex 24/03/2026 + 364 días"
+  },
+  {
+   "moneda": "LLY",
+   "ex": "2027-02-12",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 26/10/2026): ex 13/02/2026 + 364 días"
+  },
+  {
+   "moneda": "NOK",
+   "ex": "2027-02-02",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 10/10/2026): ex 03/02/2026 + 364 días"
+  },
+  {
+   "moneda": "ORCL",
+   "ex": "2027-01-08",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 27/10/2026): ex 09/01/2026 + 364 días"
+  },
+  {
+   "moneda": "RSP",
+   "ex": "2026-12-21",
+   "fuente": "marketbeat.com",
+   "detalle": "marketbeat.com (copia 23/09): ex 2025-12-22 + 364 días"
+  },
+  {
+   "moneda": "RSP",
+   "ex": "2027-03-22",
+   "fuente": "marketbeat.com",
+   "detalle": "marketbeat.com (copia 23/09): ex 2026-03-23 + 364 días"
+  },
+  {
+   "moneda": "RSP",
+   "ex": "2027-06-21",
+   "fuente": "marketbeat.com",
+   "detalle": "marketbeat.com (copia 23/09): ex 2026-06-22 + 364 días"
+  },
+  {
+   "moneda": "RSP",
+   "ex": "2027-09-20",
+   "fuente": "marketbeat.com",
+   "detalle": "marketbeat.com (copia 23/09): ex 2026-09-21 + 364 días"
+  },
+  {
+   "moneda": "SAMSUNG",
+   "ex": "2026-12-29",
+   "fuente": "make2t.kr",
+   "detalle": "make2t.kr (copia 14/12): registro 31/12/2026 según IR de Samsung, ex estimado 29/12 (T+2 y feriado del 31/12)"
+  },
+  {
+   "moneda": "SKHY",
+   "ex": "2026-12-29",
+   "fuente": "pflowmoney.com",
+   "detalle": "pflowmoney.com (copia 30/09): ex 30/12/2025, registro 31/12; 2026 estimado 30/12; se usa 29/12 como Samsung"
+  },
+  {
+   "moneda": "SKHYNIX",
+   "ex": "2026-12-29",
+   "fuente": "pflowmoney.com",
+   "detalle": "pflowmoney.com (copia 30/09): ex 30/12/2025, registro 31/12; 2026 estimado 30/12; se usa 29/12 como Samsung"
+  },
+  {
+   "moneda": "SKM",
+   "ex": "2026-12-29",
+   "fuente": "pflowmoney.com",
+   "detalle": "pflowmoney.com: SK Telecom, ex estimado 29/12/2026 (registro 31/12)"
+  },
+  {
+   "moneda": "SPY",
+   "ex": "2026-12-18",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 06/12/2026): ex 19/12/2025 + 364 días"
+  },
+  {
+   "moneda": "SPY",
+   "ex": "2026-12-31",
+   "fuente": "emisor (Duet)",
+   "detalle": "calendario State Street / ProShares 2026: posible distribución extra 31/12/2026"
+  },
+  {
+   "moneda": "SPY",
+   "ex": "2027-03-19",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 06/12/2026): ex 20/03/2026 + 364 días"
+  },
+  {
+   "moneda": "TQQQ",
+   "ex": "2026-12-31",
+   "fuente": "emisor (Duet)",
+   "detalle": "calendario State Street / ProShares 2026: posible distribución extra 31/12/2026"
+  },
+  {
+   "moneda": "TSM",
+   "ex": "2027-03-16",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 26/10/2026): ex 17/03/2026 + 364 días"
+  },
+  {
+   "moneda": "URNM",
+   "ex": "2026-12-17",
+   "fuente": "sprott.com (Duet)",
+   "detalle": "Sprott 2026 Estimated Year-End Distributions (al 31/10): ex 17/12/2026, estimado $0,00"
+  },
+  {
+   "moneda": "XLE",
+   "ex": "2026-12-21",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 17/09/2026): ex 22/12/2025 + 364 días"
+  },
+  {
+   "moneda": "XLE",
+   "ex": "2026-12-31",
+   "fuente": "emisor (Duet)",
+   "detalle": "calendario State Street / ProShares 2026: posible distribución extra 31/12/2026"
+  },
+  {
+   "moneda": "XLE",
+   "ex": "2027-03-22",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 17/09/2026): ex 23/03/2026 + 364 días"
+  }
+ ]
+}
