@@ -1,30 +1,54 @@
 {
- "nota": "v1.12.13: ex-dividendos proyectados de lo que no está en Nasdaq (mismo trimestre del año anterior + 364 días; el bot frena las entradas del lado que paga de 13 días antes a 8 días después). Lo arma Claude; se actualiza con un bloque. La terminal muestra solo 'fuente'; 'detalle' dice de qué fecha sale. 14/12: + coreanas, SKM, HYUNDAI, RSP, JPM, GD, KORU 29/12, extras posibles 30-31/12, URNM 17/12 (fuentes en 'detalle').",
- "armado": "2026-12-14",
+ "nota": "v1.12.13: ex-dividendos proyectados de lo que no está en Nasdaq (mismo trimestre del año anterior + 364 días; el bot frena las entradas del lado que paga de 13 días antes a 8 días después). Lo arma Claude; se actualiza con un bloque. La terminal muestra solo 'fuente'; 'detalle' dice de qué fecha sale. 14/12: + coreanas, SKM, HYUNDAI, RSP, JPM, GD, KORU 29/12, extras posibles 30-31/12, URNM 17/12 (fuentes en 'detalle'). 15/12: + 190 fechas de 64 monedas proyectadas con el historial de Yahoo (3 años; ex de los últimos 372 días + 364 días). 'no_pagan': sin ningún dividendo en 3 años en Yahoo; 'dejaron_de_pagar': el último fue hace más de 372 días.",
+ "armado": "2026-12-15",
  "proyectados": [
   {
-   "moneda": "BX",
-   "ex": "2027-02-08",
-   "fuente": "stockanalysis.com",
-   "detalle": "stockanalysis.com (copia 26/10/2026): ex 09/02/2026 + 364 días"
+   "moneda": "BMNR",
+   "ex": "2026-12-07",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo BMNR (leído 15/12/2026): ex 08/12/2025 + 364 días (0.01 USD)"
   },
   {
-   "moneda": "DELL",
-   "ex": "2027-01-19",
-   "fuente": "stockanalysis.com",
-   "detalle": "stockanalysis.com (copia 21/10/2026): ex 20/01/2026 + 364 días"
+   "moneda": "UNH",
+   "ex": "2026-12-07",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo UNH (leído 15/12/2026): ex 08/12/2025 + 364 días (2.21 USD)"
+  },
+  {
+   "moneda": "TSM",
+   "ex": "2026-12-10",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo TSM (leído 15/12/2026): ex 11/12/2025 + 364 días (0.835 USD)"
+  },
+  {
+   "moneda": "DIS",
+   "ex": "2026-12-14",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo DIS (leído 15/12/2026): ex 15/12/2025 + 364 días (0.75 USD)"
+  },
+  {
+   "moneda": "DLR",
+   "ex": "2026-12-14",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo DLR (leído 15/12/2026): ex 15/12/2025 + 364 días (1.22 USD)"
+  },
+  {
+   "moneda": "TMO",
+   "ex": "2026-12-14",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo TMO (leído 15/12/2026): ex 15/12/2025 + 364 días (0.43 USD)"
   },
   {
    "moneda": "EWJ",
-   "ex": "2026-12-30",
-   "fuente": "ishares.com (Duet)",
-   "detalle": "calendario iShares 2026-2028 (05/10/2026): posible distribución extra 30/12/2026 (EWZ pagó una el 30/12/2025)"
+   "ex": "2026-12-15",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo EWJ (leído 15/12/2026): ex 16/12/2025 + 364 días (3.061 USD)"
   },
   {
    "moneda": "EWT",
-   "ex": "2026-12-30",
-   "fuente": "ishares.com (Duet)",
-   "detalle": "calendario iShares 2026-2028 (05/10/2026): posible distribución extra 30/12/2026 (EWZ pagó una el 30/12/2025)"
+   "ex": "2026-12-15",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo EWT (leído 15/12/2026): ex 16/12/2025 + 364 días (2.816 USD)"
   },
   {
    "moneda": "EWY",
@@ -33,130 +57,46 @@
    "detalle": "stockanalysis.com (copia 17/09/2026): ex 16/12/2025 + 364 días"
   },
   {
-   "moneda": "EWY",
-   "ex": "2026-12-30",
-   "fuente": "ishares.com (Duet)",
-   "detalle": "calendario iShares 2026-2028 (05/10/2026): posible distribución extra 30/12/2026 (EWZ pagó una el 30/12/2025)"
-  },
-  {
    "moneda": "EWZ",
    "ex": "2026-12-15",
    "fuente": "stockanalysis.com",
    "detalle": "stockanalysis.com (copia 26/10/2026): ex 16/12/2025 + 364 días"
   },
   {
-   "moneda": "EWZ",
-   "ex": "2026-12-30",
-   "fuente": "ishares.com (Duet)",
-   "detalle": "calendario iShares 2026-2028 (05/10/2026): posible distribución extra 30/12/2026 (EWZ pagó una el 30/12/2025)"
+   "moneda": "ICE",
+   "ex": "2026-12-15",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo ICE (leído 15/12/2026): ex 16/12/2025 + 364 días (0.48 USD)"
   },
   {
-   "moneda": "EWZ",
-   "ex": "2027-06-14",
+   "moneda": "IWM",
+   "ex": "2026-12-15",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo IWM (leído 15/12/2026): ex 16/12/2025 + 364 días (0.842 USD)"
+  },
+  {
+   "moneda": "CRM",
+   "ex": "2026-12-17",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo CRM (leído 15/12/2026): ex 18/12/2025 + 364 días (0.416 USD)"
+  },
+  {
+   "moneda": "URNM",
+   "ex": "2026-12-17",
+   "fuente": "sprott.com (Duet)",
+   "detalle": "Sprott 2026 Estimated Year-End Distributions (al 31/10): ex 17/12/2026, estimado $0,00"
+  },
+  {
+   "moneda": "HPE",
+   "ex": "2026-12-18",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo HPE (leído 15/12/2026): ex 19/12/2025 + 364 días (0.143 USD)"
+  },
+  {
+   "moneda": "SPY",
+   "ex": "2026-12-18",
    "fuente": "stockanalysis.com",
-   "detalle": "stockanalysis.com (copia 26/10/2026): ex 15/06/2026 + 364 días"
-  },
-  {
-   "moneda": "GD",
-   "ex": "2027-01-15",
-   "fuente": "marketbeat.com",
-   "detalle": "marketbeat.com (copia 26/10): ex 2026-01-16 + 364 días"
-  },
-  {
-   "moneda": "GD",
-   "ex": "2027-04-09",
-   "fuente": "marketbeat.com",
-   "detalle": "marketbeat.com (copia 26/10): ex 2026-04-10 + 364 días"
-  },
-  {
-   "moneda": "GD",
-   "ex": "2027-07-01",
-   "fuente": "marketbeat.com",
-   "detalle": "marketbeat.com (copia 26/10): ex 2026-07-02 + 364 días"
-  },
-  {
-   "moneda": "GD",
-   "ex": "2027-10-08",
-   "fuente": "marketbeat.com",
-   "detalle": "marketbeat.com (copia 26/10): ex 2026-10-09 + 364 días"
-  },
-  {
-   "moneda": "GLW",
-   "ex": "2027-02-26",
-   "fuente": "stockanalysis.com",
-   "detalle": "stockanalysis.com (copia 25/10/2026): ex 27/02/2026 + 364 días"
-  },
-  {
-   "moneda": "HYUNDAI",
-   "ex": "2027-02-25",
-   "fuente": "pflowmoney.com",
-   "detalle": "pflowmoney.com: fin de año 2026, ex estimado 25/02/2027 (registro ~28/02)"
-  },
-  {
-   "moneda": "IBM",
-   "ex": "2027-02-09",
-   "fuente": "stockanalysis.com",
-   "detalle": "stockanalysis.com (copia 14/11/2026): ex 10/02/2026 + 364 días"
-  },
-  {
-   "moneda": "JPM",
-   "ex": "2027-01-06",
-   "fuente": "marketbeat.com",
-   "detalle": "marketbeat.com (copia 14/12): declarado el 08/12, ex 06/01/2027"
-  },
-  {
-   "moneda": "JPM",
-   "ex": "2027-04-05",
-   "fuente": "marketbeat.com",
-   "detalle": "marketbeat.com (copia 14/12): ex 2026-04-06 + 364 días"
-  },
-  {
-   "moneda": "JPM",
-   "ex": "2027-07-05",
-   "fuente": "marketbeat.com",
-   "detalle": "marketbeat.com (copia 14/12): ex 2026-07-06 + 364 días"
-  },
-  {
-   "moneda": "JPM",
-   "ex": "2027-10-05",
-   "fuente": "marketbeat.com",
-   "detalle": "marketbeat.com (copia 14/12): ex 2026-10-06 + 364 días"
-  },
-  {
-   "moneda": "KORU",
-   "ex": "2026-12-22",
-   "fuente": "stockanalysis.com",
-   "detalle": "stockanalysis.com (copia 21/10/2026): ex 23/12/2025 + 364 días"
-  },
-  {
-   "moneda": "KORU",
-   "ex": "2026-12-29",
-   "fuente": "direxion.com",
-   "detalle": "direxion.com: dividendo de diciembre, ex 29/12/2026 (el 22/12 del 12/12 era proyectado)"
-  },
-  {
-   "moneda": "KORU",
-   "ex": "2027-03-23",
-   "fuente": "stockanalysis.com",
-   "detalle": "stockanalysis.com (copia 21/10/2026): ex 24/03/2026 + 364 días"
-  },
-  {
-   "moneda": "LLY",
-   "ex": "2027-02-12",
-   "fuente": "stockanalysis.com",
-   "detalle": "stockanalysis.com (copia 26/10/2026): ex 13/02/2026 + 364 días"
-  },
-  {
-   "moneda": "NOK",
-   "ex": "2027-02-02",
-   "fuente": "stockanalysis.com",
-   "detalle": "stockanalysis.com (copia 10/10/2026): ex 03/02/2026 + 364 días"
-  },
-  {
-   "moneda": "ORCL",
-   "ex": "2027-01-08",
-   "fuente": "stockanalysis.com",
-   "detalle": "stockanalysis.com (copia 27/10/2026): ex 09/01/2026 + 364 días"
+   "detalle": "stockanalysis.com (copia 06/12/2026): ex 19/12/2025 + 364 días"
   },
   {
    "moneda": "RSP",
@@ -165,22 +105,58 @@
    "detalle": "marketbeat.com (copia 23/09): ex 2025-12-22 + 364 días"
   },
   {
-   "moneda": "RSP",
-   "ex": "2027-03-22",
-   "fuente": "marketbeat.com",
-   "detalle": "marketbeat.com (copia 23/09): ex 2026-03-23 + 364 días"
+   "moneda": "VST",
+   "ex": "2026-12-21",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo VST (leído 15/12/2026): ex 22/12/2025 + 364 días (0.227 USD)"
   },
   {
-   "moneda": "RSP",
-   "ex": "2027-06-21",
-   "fuente": "marketbeat.com",
-   "detalle": "marketbeat.com (copia 23/09): ex 2026-06-22 + 364 días"
+   "moneda": "XLE",
+   "ex": "2026-12-21",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 17/09/2026): ex 22/12/2025 + 364 días"
   },
   {
-   "moneda": "RSP",
-   "ex": "2027-09-20",
-   "fuente": "marketbeat.com",
-   "detalle": "marketbeat.com (copia 23/09): ex 2026-09-21 + 364 días"
+   "moneda": "KORU",
+   "ex": "2026-12-22",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 21/10/2026): ex 23/12/2025 + 364 días"
+  },
+  {
+   "moneda": "SOXS",
+   "ex": "2026-12-22",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo SOXS (leído 15/12/2026): ex 23/12/2025 + 364 días (8.2 USD)"
+  },
+  {
+   "moneda": "TMF",
+   "ex": "2026-12-22",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo TMF (leído 15/12/2026): ex 23/12/2025 + 364 días (0.459 USD)"
+  },
+  {
+   "moneda": "MDT",
+   "ex": "2026-12-25",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo MDT (leído 15/12/2026): ex 26/12/2025 + 364 días (0.71 USD)"
+  },
+  {
+   "moneda": "PM",
+   "ex": "2026-12-25",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo PM (leído 15/12/2026): ex 26/12/2025 + 364 días (1.47 USD)"
+  },
+  {
+   "moneda": "COPX",
+   "ex": "2026-12-29",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo COPX (leído 15/12/2026): ex 30/12/2025 + 364 días (1.672 USD)"
+  },
+  {
+   "moneda": "KORU",
+   "ex": "2026-12-29",
+   "fuente": "direxion.com",
+   "detalle": "direxion.com: dividendo de diciembre, ex 29/12/2026 (el 22/12 del 12/12 era proyectado)"
   },
   {
    "moneda": "SAMSUNG",
@@ -207,22 +183,40 @@
    "detalle": "pflowmoney.com: SK Telecom, ex estimado 29/12/2026 (registro 31/12)"
   },
   {
-   "moneda": "SPY",
-   "ex": "2026-12-18",
-   "fuente": "stockanalysis.com",
-   "detalle": "stockanalysis.com (copia 06/12/2026): ex 19/12/2025 + 364 días"
+   "moneda": "EWJ",
+   "ex": "2026-12-30",
+   "fuente": "ishares.com (Duet)",
+   "detalle": "calendario iShares 2026-2028 (05/10/2026): posible distribución extra 30/12/2026 (EWZ pagó una el 30/12/2025)"
+  },
+  {
+   "moneda": "EWT",
+   "ex": "2026-12-30",
+   "fuente": "ishares.com (Duet)",
+   "detalle": "calendario iShares 2026-2028 (05/10/2026): posible distribución extra 30/12/2026 (EWZ pagó una el 30/12/2025)"
+  },
+  {
+   "moneda": "EWY",
+   "ex": "2026-12-30",
+   "fuente": "ishares.com (Duet)",
+   "detalle": "calendario iShares 2026-2028 (05/10/2026): posible distribución extra 30/12/2026 (EWZ pagó una el 30/12/2025)"
+  },
+  {
+   "moneda": "EWZ",
+   "ex": "2026-12-30",
+   "fuente": "ishares.com (Duet)",
+   "detalle": "calendario iShares 2026-2028 (05/10/2026): posible distribución extra 30/12/2026 (EWZ pagó una el 30/12/2025)"
+  },
+  {
+   "moneda": "ZROZ",
+   "ex": "2026-12-30",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo ZROZ (leído 15/12/2026): ex 31/12/2025 + 364 días (0.88 USD)"
   },
   {
    "moneda": "SPY",
    "ex": "2026-12-31",
    "fuente": "emisor (Duet)",
    "detalle": "calendario State Street / ProShares 2026: posible distribución extra 31/12/2026"
-  },
-  {
-   "moneda": "SPY",
-   "ex": "2027-03-19",
-   "fuente": "stockanalysis.com",
-   "detalle": "stockanalysis.com (copia 06/12/2026): ex 20/03/2026 + 364 días"
   },
   {
    "moneda": "TQQQ",
@@ -231,34 +225,1375 @@
    "detalle": "calendario State Street / ProShares 2026: posible distribución extra 31/12/2026"
   },
   {
-   "moneda": "TSM",
-   "ex": "2027-03-16",
-   "fuente": "stockanalysis.com",
-   "detalle": "stockanalysis.com (copia 26/10/2026): ex 17/03/2026 + 364 días"
-  },
-  {
-   "moneda": "URNM",
-   "ex": "2026-12-17",
-   "fuente": "sprott.com (Duet)",
-   "detalle": "Sprott 2026 Estimated Year-End Distributions (al 31/10): ex 17/12/2026, estimado $0,00"
-  },
-  {
-   "moneda": "XLE",
-   "ex": "2026-12-21",
-   "fuente": "stockanalysis.com",
-   "detalle": "stockanalysis.com (copia 17/09/2026): ex 22/12/2025 + 364 días"
-  },
-  {
    "moneda": "XLE",
    "ex": "2026-12-31",
    "fuente": "emisor (Duet)",
    "detalle": "calendario State Street / ProShares 2026: posible distribución extra 31/12/2026"
   },
   {
+   "moneda": "JPM",
+   "ex": "2027-01-06",
+   "fuente": "marketbeat.com",
+   "detalle": "marketbeat.com (copia 14/12): declarado el 08/12, ex 06/01/2027"
+  },
+  {
+   "moneda": "ORCL",
+   "ex": "2027-01-08",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 27/10/2026): ex 09/01/2026 + 364 días"
+  },
+  {
+   "moneda": "GD",
+   "ex": "2027-01-15",
+   "fuente": "marketbeat.com",
+   "detalle": "marketbeat.com (copia 26/10): ex 2026-01-16 + 364 días"
+  },
+  {
+   "moneda": "CAT",
+   "ex": "2027-01-19",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo CAT (leído 15/12/2026): ex 20/01/2026 + 364 días (1.51 USD)"
+  },
+  {
+   "moneda": "DELL",
+   "ex": "2027-01-19",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 21/10/2026): ex 20/01/2026 + 364 días"
+  },
+  {
+   "moneda": "NOK",
+   "ex": "2027-02-02",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 10/10/2026): ex 03/02/2026 + 364 días"
+  },
+  {
+   "moneda": "VLO",
+   "ex": "2027-02-04",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo VLO (leído 15/12/2026): ex 05/02/2026 + 364 días (1.2 USD)"
+  },
+  {
+   "moneda": "BX",
+   "ex": "2027-02-08",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 26/10/2026): ex 09/02/2026 + 364 días"
+  },
+  {
+   "moneda": "IBM",
+   "ex": "2027-02-09",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 14/11/2026): ex 10/02/2026 + 364 días"
+  },
+  {
+   "moneda": "V",
+   "ex": "2027-02-09",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo V (leído 15/12/2026): ex 10/02/2026 + 364 días (0.67 USD)"
+  },
+  {
+   "moneda": "TJX",
+   "ex": "2027-02-11",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo TJX (leído 15/12/2026): ex 12/02/2026 + 364 días (0.425 USD)"
+  },
+  {
+   "moneda": "XOM",
+   "ex": "2027-02-11",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo XOM (leído 15/12/2026): ex 12/02/2026 + 364 días (1.03 USD)"
+  },
+  {
+   "moneda": "LLY",
+   "ex": "2027-02-12",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 26/10/2026): ex 13/02/2026 + 364 días"
+  },
+  {
+   "moneda": "JBL",
+   "ex": "2027-02-16",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo JBL (leído 15/12/2026): ex 17/02/2026 + 364 días (0.08 USD)"
+  },
+  {
+   "moneda": "RTX",
+   "ex": "2027-02-19",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo RTX (leído 15/12/2026): ex 20/02/2026 + 364 días (0.68 USD)"
+  },
+  {
+   "moneda": "NOC",
+   "ex": "2027-02-22",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo NOC (leído 15/12/2026): ex 23/02/2026 + 364 días (2.31 USD)"
+  },
+  {
+   "moneda": "HYUNDAI",
+   "ex": "2027-02-25",
+   "fuente": "pflowmoney.com",
+   "detalle": "pflowmoney.com: fin de año 2026, ex estimado 25/02/2027 (registro ~28/02)"
+  },
+  {
+   "moneda": "NAVER",
+   "ex": "2027-02-25",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo 035420.KS (leído 15/12/2026): ex 26/02/2026 + 364 días (2630.0 KRW)"
+  },
+  {
+   "moneda": "SKHYNIX",
+   "ex": "2027-02-25",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo 000660.KS (leído 15/12/2026): ex 26/02/2026 + 364 días (1875.0 KRW)"
+  },
+  {
+   "moneda": "B",
+   "ex": "2027-02-26",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo B (leído 15/12/2026): ex 27/02/2026 + 364 días (0.42 USD)"
+  },
+  {
+   "moneda": "GLW",
+   "ex": "2027-02-26",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 25/10/2026): ex 27/02/2026 + 364 días"
+  },
+  {
+   "moneda": "GS",
+   "ex": "2027-03-01",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo GS (leído 15/12/2026): ex 02/03/2026 + 364 días (4.5 USD)"
+  },
+  {
+   "moneda": "LMT",
+   "ex": "2027-03-01",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo LMT (leído 15/12/2026): ex 02/03/2026 + 364 días (3.45 USD)"
+  },
+  {
+   "moneda": "NKE",
+   "ex": "2027-03-01",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo NKE (leído 15/12/2026): ex 02/03/2026 + 364 días (0.41 USD)"
+  },
+  {
+   "moneda": "MCD",
+   "ex": "2027-03-02",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo MCD (leído 15/12/2026): ex 03/03/2026 + 364 días (1.86 USD)"
+  },
+  {
+   "moneda": "NEM",
+   "ex": "2027-03-02",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo NEM (leído 15/12/2026): ex 03/03/2026 + 364 días (0.26 USD)"
+  },
+  {
+   "moneda": "HANMI",
+   "ex": "2027-03-04",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo 042700.KS (leído 15/12/2026): ex 05/03/2026 + 364 días (800.0 KRW)"
+  },
+  {
+   "moneda": "UNH",
+   "ex": "2027-03-08",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo UNH (leído 15/12/2026): ex 09/03/2026 + 364 días (2.21 USD)"
+  },
+  {
+   "moneda": "HD",
+   "ex": "2027-03-11",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo HD (leído 15/12/2026): ex 12/03/2026 + 364 días (2.33 USD)"
+  },
+  {
+   "moneda": "DLR",
+   "ex": "2027-03-12",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo DLR (leído 15/12/2026): ex 13/03/2026 + 364 días (1.22 USD)"
+  },
+  {
+   "moneda": "KO",
+   "ex": "2027-03-12",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo KO (leído 15/12/2026): ex 13/03/2026 + 364 días (0.53 USD)"
+  },
+  {
+   "moneda": "TMO",
+   "ex": "2027-03-12",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo TMO (leído 15/12/2026): ex 13/03/2026 + 364 días (0.47 USD)"
+  },
+  {
+   "moneda": "ICE",
+   "ex": "2027-03-16",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo ICE (leído 15/12/2026): ex 17/03/2026 + 364 días (0.52 USD)"
+  },
+  {
+   "moneda": "IWM",
+   "ex": "2027-03-16",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo IWM (leído 15/12/2026): ex 17/03/2026 + 364 días (0.442 USD)"
+  },
+  {
+   "moneda": "TSM",
+   "ex": "2027-03-16",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 26/10/2026): ex 17/03/2026 + 364 días"
+  },
+  {
+   "moneda": "PM",
+   "ex": "2027-03-18",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo PM (leído 15/12/2026): ex 19/03/2026 + 364 días (1.47 USD)"
+  },
+  {
+   "moneda": "SPY",
+   "ex": "2027-03-19",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 06/12/2026): ex 20/03/2026 + 364 días"
+  },
+  {
+   "moneda": "VST",
+   "ex": "2027-03-19",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo VST (leído 15/12/2026): ex 20/03/2026 + 364 días (0.228 USD)"
+  },
+  {
+   "moneda": "RSP",
+   "ex": "2027-03-22",
+   "fuente": "marketbeat.com",
+   "detalle": "marketbeat.com (copia 23/09): ex 2026-03-23 + 364 días"
+  },
+  {
    "moneda": "XLE",
    "ex": "2027-03-22",
    "fuente": "stockanalysis.com",
    "detalle": "stockanalysis.com (copia 17/09/2026): ex 23/03/2026 + 364 días"
+  },
+  {
+   "moneda": "HPE",
+   "ex": "2027-03-23",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo HPE (leído 15/12/2026): ex 24/03/2026 + 364 días (0.143 USD)"
+  },
+  {
+   "moneda": "KORU",
+   "ex": "2027-03-23",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 21/10/2026): ex 24/03/2026 + 364 días"
+  },
+  {
+   "moneda": "SOXS",
+   "ex": "2027-03-23",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo SOXS (leído 15/12/2026): ex 24/03/2026 + 364 días (2.87 USD)"
+  },
+  {
+   "moneda": "TMF",
+   "ex": "2027-03-23",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo TMF (leído 15/12/2026): ex 24/03/2026 + 364 días (0.223 USD)"
+  },
+  {
+   "moneda": "MDT",
+   "ex": "2027-03-26",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo MDT (leído 15/12/2026): ex 27/03/2026 + 364 días (0.71 USD)"
+  },
+  {
+   "moneda": "LGELECTRONICS",
+   "ex": "2027-03-29",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo 066570.KS (leído 15/12/2026): ex 30/03/2026 + 364 días (850.0 KRW)"
+  },
+  {
+   "moneda": "NVO",
+   "ex": "2027-03-29",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo NVO (leído 15/12/2026): ex 30/03/2026 + 364 días (1.275 USD)"
+  },
+  {
+   "moneda": "SAMSUNG",
+   "ex": "2027-03-29",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo 005930.KS (leído 15/12/2026): ex 30/03/2026 + 364 días (372.0 KRW)"
+  },
+  {
+   "moneda": "SOFTBANK",
+   "ex": "2027-03-29",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo 9984.T (leído 15/12/2026): ex 30/03/2026 + 364 días (5.5 JPY)"
+  },
+  {
+   "moneda": "WPM",
+   "ex": "2027-03-30",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo WPM (leído 15/12/2026): ex 31/03/2026 + 364 días (0.195 USD)"
+  },
+  {
+   "moneda": "ZROZ",
+   "ex": "2027-03-31",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo ZROZ (leído 15/12/2026): ex 01/04/2026 + 364 días (0.82 USD)"
+  },
+  {
+   "moneda": "JPM",
+   "ex": "2027-04-05",
+   "fuente": "marketbeat.com",
+   "detalle": "marketbeat.com (copia 14/12): ex 2026-04-06 + 364 días"
+  },
+  {
+   "moneda": "ACN",
+   "ex": "2027-04-08",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo ACN (leído 15/12/2026): ex 09/04/2026 + 364 días (1.63 USD)"
+  },
+  {
+   "moneda": "CRM",
+   "ex": "2027-04-08",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo CRM (leído 15/12/2026): ex 09/04/2026 + 364 días (0.44 USD)"
+  },
+  {
+   "moneda": "ORCL",
+   "ex": "2027-04-08",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo ORCL (leído 15/12/2026): ex 09/04/2026 + 364 días (0.5 USD)"
+  },
+  {
+   "moneda": "GD",
+   "ex": "2027-04-09",
+   "fuente": "marketbeat.com",
+   "detalle": "marketbeat.com (copia 26/10): ex 2026-04-10 + 364 días"
+  },
+  {
+   "moneda": "CAT",
+   "ex": "2027-04-19",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo CAT (leído 15/12/2026): ex 20/04/2026 + 364 días (1.51 USD)"
+  },
+  {
+   "moneda": "DELL",
+   "ex": "2027-04-20",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo DELL (leído 15/12/2026): ex 21/04/2026 + 364 días (0.63 USD)"
+  },
+  {
+   "moneda": "ZHONGJI",
+   "ex": "2027-04-29",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo 300308.SZ (leído 15/12/2026): ex 30/04/2026 + 364 días (1.0 CNY)"
+  },
+  {
+   "moneda": "BX",
+   "ex": "2027-05-03",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo BX (leído 15/12/2026): ex 04/05/2026 + 364 días (1.16 USD)"
+  },
+  {
+   "moneda": "IBM",
+   "ex": "2027-05-07",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo IBM (leído 15/12/2026): ex 08/05/2026 + 364 días (1.69 USD)"
+  },
+  {
+   "moneda": "V",
+   "ex": "2027-05-11",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo V (leído 15/12/2026): ex 12/05/2026 + 364 días (0.67 USD)"
+  },
+  {
+   "moneda": "TJX",
+   "ex": "2027-05-13",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo TJX (leído 15/12/2026): ex 14/05/2026 + 364 días (0.48 USD)"
+  },
+  {
+   "moneda": "JBL",
+   "ex": "2027-05-14",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo JBL (leído 15/12/2026): ex 15/05/2026 + 364 días (0.08 USD)"
+  },
+  {
+   "moneda": "LLY",
+   "ex": "2027-05-14",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo LLY (leído 15/12/2026): ex 15/05/2026 + 364 días (1.73 USD)"
+  },
+  {
+   "moneda": "POPMART",
+   "ex": "2027-05-14",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo 9992.HK (leído 15/12/2026): ex 15/05/2026 + 364 días (2.7248 HKD)"
+  },
+  {
+   "moneda": "TENCENT",
+   "ex": "2027-05-14",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo 0700.HK (leído 15/12/2026): ex 15/05/2026 + 364 días (5.3 HKD)"
+  },
+  {
+   "moneda": "XOM",
+   "ex": "2027-05-14",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo XOM (leído 15/12/2026): ex 15/05/2026 + 364 días (1.03 USD)"
+  },
+  {
+   "moneda": "VLO",
+   "ex": "2027-05-20",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo VLO (leído 15/12/2026): ex 21/05/2026 + 364 días (1.2 USD)"
+  },
+  {
+   "moneda": "RTX",
+   "ex": "2027-05-21",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo RTX (leído 15/12/2026): ex 22/05/2026 + 364 días (0.73 USD)"
+  },
+  {
+   "moneda": "NEM",
+   "ex": "2027-05-26",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo NEM (leído 15/12/2026): ex 27/05/2026 + 364 días (0.26 USD)"
+  },
+  {
+   "moneda": "WPM",
+   "ex": "2027-05-26",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo WPM (leído 15/12/2026): ex 27/05/2026 + 364 días (0.195 USD)"
+  },
+  {
+   "moneda": "HYUNDAI",
+   "ex": "2027-05-27",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo 005380.KS (leído 15/12/2026): ex 28/05/2026 + 364 días (2500.0 KRW)"
+  },
+  {
+   "moneda": "SKHYNIX",
+   "ex": "2027-05-27",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo 000660.KS (leído 15/12/2026): ex 28/05/2026 + 364 días (375.0 KRW)"
+  },
+  {
+   "moneda": "B",
+   "ex": "2027-05-28",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo B (leído 15/12/2026): ex 29/05/2026 + 364 días (0.175 USD)"
+  },
+  {
+   "moneda": "GLW",
+   "ex": "2027-05-28",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo GLW (leído 15/12/2026): ex 29/05/2026 + 364 días (0.28 USD)"
+  },
+  {
+   "moneda": "GS",
+   "ex": "2027-05-31",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo GS (leído 15/12/2026): ex 01/06/2026 + 364 días (4.5 USD)"
+  },
+  {
+   "moneda": "LMT",
+   "ex": "2027-05-31",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo LMT (leído 15/12/2026): ex 01/06/2026 + 364 días (3.45 USD)"
+  },
+  {
+   "moneda": "NKE",
+   "ex": "2027-05-31",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo NKE (leído 15/12/2026): ex 01/06/2026 + 364 días (0.41 USD)"
+  },
+  {
+   "moneda": "NOC",
+   "ex": "2027-05-31",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo NOC (leído 15/12/2026): ex 01/06/2026 + 364 días (2.47 USD)"
+  },
+  {
+   "moneda": "MCD",
+   "ex": "2027-06-01",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo MCD (leído 15/12/2026): ex 02/06/2026 + 364 días (1.86 USD)"
+  },
+  {
+   "moneda": "HD",
+   "ex": "2027-06-03",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo HD (leído 15/12/2026): ex 04/06/2026 + 364 días (2.33 USD)"
+  },
+  {
+   "moneda": "BABA",
+   "ex": "2027-06-10",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo BABA (leído 15/12/2026): ex 11/06/2026 + 364 días (1.05 USD)"
+  },
+  {
+   "moneda": "CRM",
+   "ex": "2027-06-10",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo CRM (leído 15/12/2026): ex 11/06/2026 + 364 días (0.44 USD)"
+  },
+  {
+   "moneda": "TSM",
+   "ex": "2027-06-10",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo TSM (leído 15/12/2026): ex 11/06/2026 + 364 días (0.955 USD)"
+  },
+  {
+   "moneda": "DLR",
+   "ex": "2027-06-14",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo DLR (leído 15/12/2026): ex 15/06/2026 + 364 días (1.22 USD)"
+  },
+  {
+   "moneda": "EWJ",
+   "ex": "2027-06-14",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo EWJ (leído 15/12/2026): ex 15/06/2026 + 364 días (0.501 USD)"
+  },
+  {
+   "moneda": "EWZ",
+   "ex": "2027-06-14",
+   "fuente": "stockanalysis.com",
+   "detalle": "stockanalysis.com (copia 26/10/2026): ex 15/06/2026 + 364 días"
+  },
+  {
+   "moneda": "ICE",
+   "ex": "2027-06-14",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo ICE (leído 15/12/2026): ex 15/06/2026 + 364 días (0.52 USD)"
+  },
+  {
+   "moneda": "IGV",
+   "ex": "2027-06-14",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo IGV (leído 15/12/2026): ex 15/06/2026 + 364 días (0.017 USD)"
+  },
+  {
+   "moneda": "IWM",
+   "ex": "2027-06-14",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo IWM (leído 15/12/2026): ex 15/06/2026 + 364 días (0.695 USD)"
+  },
+  {
+   "moneda": "KO",
+   "ex": "2027-06-14",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo KO (leído 15/12/2026): ex 15/06/2026 + 364 días (0.53 USD)"
+  },
+  {
+   "moneda": "TMO",
+   "ex": "2027-06-14",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo TMO (leído 15/12/2026): ex 15/06/2026 + 364 días (0.47 USD)"
+  },
+  {
+   "moneda": "UNH",
+   "ex": "2027-06-14",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo UNH (leído 15/12/2026): ex 15/06/2026 + 364 días (2.32 USD)"
+  },
+  {
+   "moneda": "HPE",
+   "ex": "2027-06-15",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo HPE (leído 15/12/2026): ex 16/06/2026 + 364 días (0.143 USD)"
+  },
+  {
+   "moneda": "SPY",
+   "ex": "2027-06-17",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo SPY (leído 15/12/2026): ex 18/06/2026 + 364 días (1.904 USD)"
+  },
+  {
+   "moneda": "RSP",
+   "ex": "2027-06-21",
+   "fuente": "marketbeat.com",
+   "detalle": "marketbeat.com (copia 23/09): ex 2026-06-22 + 364 días"
+  },
+  {
+   "moneda": "VST",
+   "ex": "2027-06-21",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo VST (leído 15/12/2026): ex 22/06/2026 + 364 días (0.229 USD)"
+  },
+  {
+   "moneda": "XLE",
+   "ex": "2027-06-21",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo XLE (leído 15/12/2026): ex 22/06/2026 + 364 días (0.385 USD)"
+  },
+  {
+   "moneda": "SOXS",
+   "ex": "2027-06-22",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo SOXS (leído 15/12/2026): ex 23/06/2026 + 364 días (0.38 USD)"
+  },
+  {
+   "moneda": "TMF",
+   "ex": "2027-06-22",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo TMF (leído 15/12/2026): ex 23/06/2026 + 364 días (0.365 USD)"
+  },
+  {
+   "moneda": "PM",
+   "ex": "2027-06-24",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo PM (leído 15/12/2026): ex 25/06/2026 + 364 días (1.47 USD)"
+  },
+  {
+   "moneda": "MDT",
+   "ex": "2027-06-25",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo MDT (leído 15/12/2026): ex 26/06/2026 + 364 días (0.72 USD)"
+  },
+  {
+   "moneda": "COPX",
+   "ex": "2027-06-28",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo COPX (leído 15/12/2026): ex 29/06/2026 + 364 días (0.258 USD)"
+  },
+  {
+   "moneda": "KUAISHOU",
+   "ex": "2027-06-28",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo 1024.HK (leído 15/12/2026): ex 29/06/2026 + 364 días (0.69 HKD)"
+  },
+  {
+   "moneda": "SAMSUNG",
+   "ex": "2027-06-28",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo 005930.KS (leído 15/12/2026): ex 29/06/2026 + 364 días (374.0 KRW)"
+  },
+  {
+   "moneda": "DIS",
+   "ex": "2027-06-29",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo DIS (leído 15/12/2026): ex 30/06/2026 + 364 días (0.75 USD)"
+  },
+  {
+   "moneda": "ZROZ",
+   "ex": "2027-06-30",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo ZROZ (leído 15/12/2026): ex 01/07/2026 + 364 días (0.81 USD)"
+  },
+  {
+   "moneda": "FOXCONN",
+   "ex": "2027-07-01",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo 2317.TW (leído 15/12/2026): ex 02/07/2026 + 364 días (7.171792 TWD)"
+  },
+  {
+   "moneda": "GD",
+   "ex": "2027-07-01",
+   "fuente": "marketbeat.com",
+   "detalle": "marketbeat.com (copia 26/10): ex 2026-07-02 + 364 días"
+  },
+  {
+   "moneda": "JPM",
+   "ex": "2027-07-05",
+   "fuente": "marketbeat.com",
+   "detalle": "marketbeat.com (copia 14/12): ex 2026-07-06 + 364 días"
+  },
+  {
+   "moneda": "ACN",
+   "ex": "2027-07-08",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo ACN (leído 15/12/2026): ex 09/07/2026 + 364 días (1.63 USD)"
+  },
+  {
+   "moneda": "ORCL",
+   "ex": "2027-07-09",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo ORCL (leído 15/12/2026): ex 10/07/2026 + 364 días (0.5 USD)"
+  },
+  {
+   "moneda": "CAT",
+   "ex": "2027-07-19",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo CAT (leído 15/12/2026): ex 20/07/2026 + 364 días (1.63 USD)"
+  },
+  {
+   "moneda": "DELL",
+   "ex": "2027-07-20",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo DELL (leído 15/12/2026): ex 21/07/2026 + 364 días (0.63 USD)"
+  },
+  {
+   "moneda": "VLO",
+   "ex": "2027-07-30",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo VLO (leído 15/12/2026): ex 31/07/2026 + 364 días (1.2 USD)"
+  },
+  {
+   "moneda": "BX",
+   "ex": "2027-08-02",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo BX (leído 15/12/2026): ex 03/08/2026 + 364 días (1.29 USD)"
+  },
+  {
+   "moneda": "IBM",
+   "ex": "2027-08-09",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo IBM (leído 15/12/2026): ex 10/08/2026 + 364 días (1.69 USD)"
+  },
+  {
+   "moneda": "V",
+   "ex": "2027-08-10",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo V (leído 15/12/2026): ex 11/08/2026 + 364 días (0.67 USD)"
+  },
+  {
+   "moneda": "LGELECTRONICS",
+   "ex": "2027-08-11",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo 066570.KS (leído 15/12/2026): ex 12/08/2026 + 364 días (500.0 KRW)"
+  },
+  {
+   "moneda": "TJX",
+   "ex": "2027-08-12",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo TJX (leído 15/12/2026): ex 13/08/2026 + 364 días (0.48 USD)"
+  },
+  {
+   "moneda": "JBL",
+   "ex": "2027-08-13",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo JBL (leído 15/12/2026): ex 14/08/2026 + 364 días (0.08 USD)"
+  },
+  {
+   "moneda": "LLY",
+   "ex": "2027-08-13",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo LLY (leído 15/12/2026): ex 14/08/2026 + 364 días (1.73 USD)"
+  },
+  {
+   "moneda": "RTX",
+   "ex": "2027-08-13",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo RTX (leído 15/12/2026): ex 14/08/2026 + 364 días (0.73 USD)"
+  },
+  {
+   "moneda": "NVO",
+   "ex": "2027-08-16",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo NVO (leído 15/12/2026): ex 17/08/2026 + 364 días (0.579 USD)"
+  },
+  {
+   "moneda": "XOM",
+   "ex": "2027-08-16",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo XOM (leído 15/12/2026): ex 17/08/2026 + 364 días (1.03 USD)"
+  },
+  {
+   "moneda": "WPM",
+   "ex": "2027-08-19",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo WPM (leído 15/12/2026): ex 20/08/2026 + 364 días (0.195 USD)"
+  },
+  {
+   "moneda": "MSTU",
+   "ex": "2027-08-24",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo MSTU (leído 15/12/2026): ex 25/08/2026 + 364 días (0.288 USD)"
+  },
+  {
+   "moneda": "HYUNDAI",
+   "ex": "2027-08-27",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo 005380.KS (leído 15/12/2026): ex 28/08/2026 + 364 días (2500.0 KRW)"
+  },
+  {
+   "moneda": "SKHYNIX",
+   "ex": "2027-08-27",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo 000660.KS (leído 15/12/2026): ex 28/08/2026 + 364 días (375.0 KRW)"
+  },
+  {
+   "moneda": "B",
+   "ex": "2027-08-30",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo B (leído 15/12/2026): ex 31/08/2026 + 364 días (0.175 USD)"
+  },
+  {
+   "moneda": "GLW",
+   "ex": "2027-08-30",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo GLW (leído 15/12/2026): ex 31/08/2026 + 364 días (0.28 USD)"
+  },
+  {
+   "moneda": "NOC",
+   "ex": "2027-08-30",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo NOC (leído 15/12/2026): ex 31/08/2026 + 364 días (2.47 USD)"
+  },
+  {
+   "moneda": "GS",
+   "ex": "2027-08-31",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo GS (leído 15/12/2026): ex 01/09/2026 + 364 días (5.0 USD)"
+  },
+  {
+   "moneda": "LMT",
+   "ex": "2027-08-31",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo LMT (leído 15/12/2026): ex 01/09/2026 + 364 días (3.45 USD)"
+  },
+  {
+   "moneda": "MCD",
+   "ex": "2027-08-31",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo MCD (leído 15/12/2026): ex 01/09/2026 + 364 días (1.86 USD)"
+  },
+  {
+   "moneda": "NKE",
+   "ex": "2027-08-31",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo NKE (leído 15/12/2026): ex 01/09/2026 + 364 días (0.41 USD)"
+  },
+  {
+   "moneda": "HD",
+   "ex": "2027-09-02",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo HD (leído 15/12/2026): ex 03/09/2026 + 364 días (2.33 USD)"
+  },
+  {
+   "moneda": "NEM",
+   "ex": "2027-09-02",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo NEM (leído 15/12/2026): ex 03/09/2026 + 364 días (0.26 USD)"
+  },
+  {
+   "moneda": "UNH",
+   "ex": "2027-09-13",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo UNH (leído 15/12/2026): ex 14/09/2026 + 364 días (2.32 USD)"
+  },
+  {
+   "moneda": "DLR",
+   "ex": "2027-09-14",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo DLR (leído 15/12/2026): ex 15/09/2026 + 364 días (1.22 USD)"
+  },
+  {
+   "moneda": "IWM",
+   "ex": "2027-09-14",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo IWM (leído 15/12/2026): ex 15/09/2026 + 364 días (0.75 USD)"
+  },
+  {
+   "moneda": "KO",
+   "ex": "2027-09-14",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo KO (leído 15/12/2026): ex 15/09/2026 + 364 días (0.53 USD)"
+  },
+  {
+   "moneda": "TMO",
+   "ex": "2027-09-14",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo TMO (leído 15/12/2026): ex 15/09/2026 + 364 días (0.47 USD)"
+  },
+  {
+   "moneda": "ICE",
+   "ex": "2027-09-15",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo ICE (leído 15/12/2026): ex 16/09/2026 + 364 días (0.52 USD)"
+  },
+  {
+   "moneda": "TSM",
+   "ex": "2027-09-15",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo TSM (leído 15/12/2026): ex 16/09/2026 + 364 días (1.107 USD)"
+  },
+  {
+   "moneda": "CRM",
+   "ex": "2027-09-16",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo CRM (leído 15/12/2026): ex 17/09/2026 + 364 días (0.44 USD)"
+  },
+  {
+   "moneda": "HPE",
+   "ex": "2027-09-16",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo HPE (leído 15/12/2026): ex 17/09/2026 + 364 días (0.143 USD)"
+  },
+  {
+   "moneda": "SPY",
+   "ex": "2027-09-17",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo SPY (leído 15/12/2026): ex 18/09/2026 + 364 días (1.889 USD)"
+  },
+  {
+   "moneda": "RSP",
+   "ex": "2027-09-20",
+   "fuente": "marketbeat.com",
+   "detalle": "marketbeat.com (copia 23/09): ex 2026-09-21 + 364 días"
+  },
+  {
+   "moneda": "VST",
+   "ex": "2027-09-20",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo VST (leído 15/12/2026): ex 21/09/2026 + 364 días (0.23 USD)"
+  },
+  {
+   "moneda": "XLE",
+   "ex": "2027-09-20",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo XLE (leído 15/12/2026): ex 21/09/2026 + 364 días (0.38 USD)"
+  },
+  {
+   "moneda": "SOXL",
+   "ex": "2027-09-21",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo SOXL (leído 15/12/2026): ex 22/09/2026 + 364 días (0.093 USD)"
+  },
+  {
+   "moneda": "SOXS",
+   "ex": "2027-09-21",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo SOXS (leído 15/12/2026): ex 22/09/2026 + 364 días (0.436 USD)"
+  },
+  {
+   "moneda": "TMF",
+   "ex": "2027-09-21",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo TMF (leído 15/12/2026): ex 22/09/2026 + 364 días (0.351 USD)"
+  },
+  {
+   "moneda": "MDT",
+   "ex": "2027-09-24",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo MDT (leído 15/12/2026): ex 25/09/2026 + 364 días (0.72 USD)"
+  },
+  {
+   "moneda": "KIOXIA",
+   "ex": "2027-09-28",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo 285A.T (leído 15/12/2026): ex 29/09/2026 + 364 días (30.0 JPY)"
+  },
+  {
+   "moneda": "SAMSUNG",
+   "ex": "2027-09-28",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo 005930.KS (leído 15/12/2026): ex 29/09/2026 + 364 días (4601.0 KRW)"
+  },
+  {
+   "moneda": "SOFTBANK",
+   "ex": "2027-09-28",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo 9984.T (leído 15/12/2026): ex 29/09/2026 + 364 días (5.5 JPY)"
+  },
+  {
+   "moneda": "ZROZ",
+   "ex": "2027-09-30",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo ZROZ (leído 15/12/2026): ex 01/10/2026 + 364 días (0.55 USD)"
+  },
+  {
+   "moneda": "PM",
+   "ex": "2027-10-01",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo PM (leído 15/12/2026): ex 02/10/2026 + 364 días (1.6 USD)"
+  },
+  {
+   "moneda": "JPM",
+   "ex": "2027-10-05",
+   "fuente": "marketbeat.com",
+   "detalle": "marketbeat.com (copia 14/12): ex 2026-10-06 + 364 días"
+  },
+  {
+   "moneda": "GD",
+   "ex": "2027-10-08",
+   "fuente": "marketbeat.com",
+   "detalle": "marketbeat.com (copia 26/10): ex 2026-10-09 + 364 días"
+  },
+  {
+   "moneda": "ORCL",
+   "ex": "2027-10-08",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo ORCL (leído 15/12/2026): ex 09/10/2026 + 364 días (0.5 USD)"
+  },
+  {
+   "moneda": "ZHONGJI",
+   "ex": "2027-10-11",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo 300308.SZ (leído 15/12/2026): ex 12/10/2026 + 364 días (1.2 CNY)"
+  },
+  {
+   "moneda": "ACN",
+   "ex": "2027-10-12",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo ACN (leído 15/12/2026): ex 13/10/2026 + 364 días (1.71 USD)"
+  },
+  {
+   "moneda": "DELL",
+   "ex": "2027-10-19",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo DELL (leído 15/12/2026): ex 20/10/2026 + 364 días (0.63 USD)"
+  },
+  {
+   "moneda": "CAT",
+   "ex": "2027-10-25",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo CAT (leído 15/12/2026): ex 26/10/2026 + 364 días (1.63 USD)"
+  },
+  {
+   "moneda": "BX",
+   "ex": "2027-11-01",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo BX (leído 15/12/2026): ex 02/11/2026 + 364 días (1.12 USD)"
+  },
+  {
+   "moneda": "IBM",
+   "ex": "2027-11-09",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo IBM (leído 15/12/2026): ex 10/11/2026 + 364 días (1.69 USD)"
+  },
+  {
+   "moneda": "V",
+   "ex": "2027-11-09",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo V (leído 15/12/2026): ex 10/11/2026 + 364 días (0.78 USD)"
+  },
+  {
+   "moneda": "TJX",
+   "ex": "2027-11-11",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo TJX (leído 15/12/2026): ex 12/11/2026 + 364 días (0.48 USD)"
+  },
+  {
+   "moneda": "GLW",
+   "ex": "2027-11-12",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo GLW (leído 15/12/2026): ex 13/11/2026 + 364 días (0.28 USD)"
+  },
+  {
+   "moneda": "LLY",
+   "ex": "2027-11-12",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo LLY (leído 15/12/2026): ex 13/11/2026 + 364 días (1.73 USD)"
+  },
+  {
+   "moneda": "JBL",
+   "ex": "2027-11-15",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo JBL (leído 15/12/2026): ex 16/11/2026 + 364 días (0.08 USD)"
+  },
+  {
+   "moneda": "XOM",
+   "ex": "2027-11-15",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo XOM (leído 15/12/2026): ex 16/11/2026 + 364 días (1.07 USD)"
+  },
+  {
+   "moneda": "WPM",
+   "ex": "2027-11-18",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo WPM (leído 15/12/2026): ex 19/11/2026 + 364 días (0.195 USD)"
+  },
+  {
+   "moneda": "RTX",
+   "ex": "2027-11-19",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo RTX (leído 15/12/2026): ex 20/11/2026 + 364 días (0.73 USD)"
+  },
+  {
+   "moneda": "VLO",
+   "ex": "2027-11-23",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo VLO (leído 15/12/2026): ex 24/11/2026 + 364 días (1.2 USD)"
+  },
+  {
+   "moneda": "NEM",
+   "ex": "2027-11-24",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo NEM (leído 15/12/2026): ex 25/11/2026 + 364 días (0.26 USD)"
+  },
+  {
+   "moneda": "HYUNDAI",
+   "ex": "2027-11-26",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo 005380.KS (leído 15/12/2026): ex 27/11/2026 + 364 días (2500.0 KRW)"
+  },
+  {
+   "moneda": "SKHYNIX",
+   "ex": "2027-11-26",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo 000660.KS (leído 15/12/2026): ex 27/11/2026 + 364 días (20000.0 KRW)"
+  },
+  {
+   "moneda": "B",
+   "ex": "2027-11-29",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo B (leído 15/12/2026): ex 30/11/2026 + 364 días (0.175 USD)"
+  },
+  {
+   "moneda": "CCJ",
+   "ex": "2027-11-29",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo CCJ (leído 15/12/2026): ex 30/11/2026 + 364 días (0.168 USD)"
+  },
+  {
+   "moneda": "NOC",
+   "ex": "2027-11-29",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo NOC (leído 15/12/2026): ex 30/11/2026 + 364 días (2.47 USD)"
+  },
+  {
+   "moneda": "KO",
+   "ex": "2027-11-30",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo KO (leído 15/12/2026): ex 01/12/2026 + 364 días (0.53 USD)"
+  },
+  {
+   "moneda": "LMT",
+   "ex": "2027-11-30",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo LMT (leído 15/12/2026): ex 01/12/2026 + 364 días (3.6 USD)"
+  },
+  {
+   "moneda": "MCD",
+   "ex": "2027-11-30",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo MCD (leído 15/12/2026): ex 01/12/2026 + 364 días (1.93 USD)"
+  },
+  {
+   "moneda": "NKE",
+   "ex": "2027-11-30",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo NKE (leído 15/12/2026): ex 01/12/2026 + 364 días (0.41 USD)"
+  },
+  {
+   "moneda": "GS",
+   "ex": "2027-12-01",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo GS (leído 15/12/2026): ex 02/12/2026 + 364 días (5.0 USD)"
+  },
+  {
+   "moneda": "HD",
+   "ex": "2027-12-02",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo HD (leído 15/12/2026): ex 03/12/2026 + 364 días (2.33 USD)"
+  },
+  {
+   "moneda": "UNH",
+   "ex": "2027-12-06",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo UNH (leído 15/12/2026): ex 07/12/2026 + 364 días (2.32 USD)"
+  },
+  {
+   "moneda": "BMNR",
+   "ex": "2027-12-07",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo BMNR (leído 15/12/2026): ex 08/12/2026 + 364 días (0.01 USD)"
+  },
+  {
+   "moneda": "HPE",
+   "ex": "2027-12-08",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo HPE (leído 15/12/2026): ex 09/12/2026 + 364 días (0.17 USD)"
+  },
+  {
+   "moneda": "TSM",
+   "ex": "2027-12-09",
+   "fuente": "Yahoo (historial)",
+   "detalle": "Yahoo TSM (leído 15/12/2026): ex 10/12/2026 + 364 días (1.06 USD)"
   }
+ ],
+ "no_pagan": [
+  "AAOI",
+  "ABCL",
+  "ABSI",
+  "ABVX",
+  "AEHR",
+  "AGPU",
+  "AKAM",
+  "ALAB",
+  "AMC",
+  "AMD",
+  "AMZN",
+  "ANT",
+  "APLD",
+  "APP",
+  "ARM",
+  "ASST",
+  "ASTS",
+  "AXTI",
+  "BA",
+  "BB",
+  "BE",
+  "BEAM",
+  "BFLY",
+  "BNC",
+  "BOT",
+  "BRK.B",
+  "BRKB",
+  "BWET",
+  "CBRS",
+  "CCXI",
+  "CHYM",
+  "CIEN",
+  "CIFR",
+  "COHR",
+  "COIN",
+  "CRCL",
+  "CRDO",
+  "CRML",
+  "CRON",
+  "CRWD",
+  "CRWV",
+  "CSOPSKHYNIX2L",
+  "CVNA",
+  "CYPH",
+  "DFTX",
+  "DGXX",
+  "DJT",
+  "DKNG",
+  "DOCU",
+  "DRAM",
+  "DUOL",
+  "DXYZ",
+  "FCEL",
+  "FLEX",
+  "FLNC",
+  "FSLY",
+  "FTNT",
+  "FWDI",
+  "GLXY",
+  "GME",
+  "GNRC",
+  "GPRO",
+  "GRAB",
+  "GRND",
+  "HIMS",
+  "HOOD",
+  "HSAI",
+  "HUBS",
+  "HUT",
+  "IBIT",
+  "IBRX",
+  "ILMN",
+  "IMTX",
+  "IONQ",
+  "IOVA",
+  "IREN",
+  "KEEL",
+  "KSTR",
+  "LITE",
+  "LPTH",
+  "LSCC",
+  "LULU",
+  "LUNR",
+  "LYTE",
+  "MEITUAN",
+  "MITK",
+  "MMED",
+  "MRNA",
+  "MSTR",
+  "MVLL",
+  "MX",
+  "MXL",
+  "NBIS",
+  "NBR",
+  "NCLD",
+  "NET",
+  "NFLX",
+  "NOW",
+  "NU",
+  "NUAI",
+  "NVTS",
+  "OKLO",
+  "ONDS",
+  "OUST",
+  "PANW",
+  "PATH",
+  "PAYP",
+  "PENG",
+  "PL",
+  "PLTR",
+  "PLUG",
+  "PRE",
+  "PRLB",
+  "PRME",
+  "PURR",
+  "QNT",
+  "QURE",
+  "RBLX",
+  "RCAT",
+  "RDCM",
+  "RDDT",
+  "RDW",
+  "RIVN",
+  "RKLB",
+  "RVMD",
+  "SBET",
+  "SECZ",
+  "SERV",
+  "SHAZ",
+  "SMCI",
+  "SNDK",
+  "SNOW",
+  "SNPS",
+  "SNXX",
+  "SPCE",
+  "SPCX",
+  "SPRB",
+  "STXX",
+  "SUIG",
+  "TE",
+  "TEAM",
+  "TEM",
+  "TMDX",
+  "TSLA",
+  "TTWO",
+  "TWST",
+  "U",
+  "UBER",
+  "USAR",
+  "USDE",
+  "UUUU",
+  "UVXY",
+  "VCX",
+  "WOLF",
+  "WYFI",
+  "XIAOMI",
+  "XMTR",
+  "YUBICO",
+  "ZBRA",
+  "ZETA",
+  "ZS"
+ ],
+ "dejaron_de_pagar": [
+  {
+   "moneda": "FXF",
+   "ultimo_ex": "2024-04-01"
+  },
+  {
+   "moneda": "NOK",
+   "ultimo_ex": "2025-07-29"
+  },
+  {
+   "moneda": "SDEV",
+   "ultimo_ex": "2025-09-30"
+  },
+  {
+   "moneda": "SKM",
+   "ultimo_ex": "2025-05-30"
+  }
+ ],
+ "sin_dato_yahoo": [
+  "ANTHROPIC",
+  "BBX",
+  "CXMT",
+  "MINIMAX",
+  "MOONSHOT",
+  "OPENAI",
+  "OURA",
+  "POLYMARKET",
+  "QNTX",
+  "SIVE",
+  "UNITREE",
+  "ZHIPU"
  ]
 }
